@@ -1,0 +1,255 @@
+body {
+    background-image: url("../images/about2.jpg");
+    backdrop-filter: blur(5px);
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+  }
+  
+  a {
+    text-decoration: none;
+    color: #007bff;
+    transition: transform 0.3s ease;
+  }
+  
+  a:hover {
+    transform: scale(1.2);
+  }
+  
+  .home-main {
+    padding: 20px;
+  }
+  
+  /* Home Section */
+  .home {
+    background-image: url("../image/bg4.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+  }
+  
+  .home h3 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #45a049;
+  }
+  
+  .home p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #2163249d;
+  }
+  
+  .home .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4caf50;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  .home .btn:hover {
+    background-color: #45a049;
+  }
+  
+  /* Products Section */
+  .products {
+    padding: 20px;
+    margin-top: 20px;
+  }
+  
+  .products .title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+    text-align: center;
+  }
+  
+  .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+  }
+
+  .image {
+    width: 150px;     /* Ubah sesuai kebutuhan, misalnya 150px */
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;   /* Tengahin gambar */
+}
+
+  
+  .box {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .box .image {
+    width: 100%;
+    display: block;
+    border-radius: 30px;
+    transition: transform 0.3s ease;
+  }
+  
+  .box:hover .image {
+    transform: scale(1.2);
+  }
+  
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  
+  .box:hover .overlay {
+    opacity: 1;
+  }
+  
+  .overlay .name {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+  
+  .overlay .price {
+    font-size: 16px;
+    margin-bottom: 5px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+  
+  .btn-container {
+    display: flex;
+  }
+  
+  .btn-container input[type="submit"] {
+    margin: 0 5px;
+    padding: 8px 12px;
+    background-color: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-container input[type="submit"]:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+  
+  .more-btn {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .more-btn .option-btn {
+    background-image: url("../images/bg3.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 10px 20px;
+    color: #000000;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    display: inline-block;
+  }
+  
+  .more-btn .option-btn:hover {
+    background-color: #45a091;
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+  }
+  
+  .btn-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  input.qty {
+    width: 30px;
+    height: 20px;
+    padding: 2px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    background-color: transparent;
+    color: inherit;
+    font-size: 12px;
+    opacity: 0.7;
+    border-radius: 3px;
+    transition: opacity 0.3s ease;
+    outline: none;
+    margin-bottom: 5px;
+  }
+  
+  input.qty:hover,
+  input.qty:focus {
+    opacity: 1;
+  }
+  
+  .option-btn,
+  .btn {
+    width: auto;
+    margin: 0;
+  }
+  
+  /* Home Contact Section */
+  .home-contact {
+    background-color: #45a04948;
+    padding: 20px;
+    margin-top: 20px;
+    color: #fff;
+    text-align: center;
+  }
+  
+  .home-contact h3 {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+  
+  .home-contact p {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+  
+  .home-contact .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff6f61;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  .home-contact .btn:hover {
+    background-color: #f3a8a1;
+  }
+  
